@@ -11,11 +11,12 @@ If you're looking for the FreedomHotspot product, that's at [freedomhotspot.com]
 | Path | Purpose |
 |---|---|
 | [`profile/README.md`](profile/README.md) | The content rendered on [github.com/FreedomHotspot](https://github.com/FreedomHotspot). Updated when the public-facing org pitch changes. |
+| [`.github/pull_request_template.md`](.github/pull_request_template.md) | The default pull request description for every repository in the organisation that has no template of its own. |
 | `README.md` (this file) | Explains the repo to anyone who clicks through to it. |
 
 ## Sister repo
 
-Org-level templates that should apply across our **private** repositories — `CONTRIBUTING.md`, pull-request templates, issue templates, and so on — live in a separate, **private** `.github-private` repository. GitHub's `.github` lookup falls back from a private repo's own `.github/` directory to the org-level `.github-private` repo for any private member repo. This split keeps the public profile in this repository minimal and out of view of contributor templates that aren't relevant to outside readers.
+Contributor guidance for our **private** repositories, such as `CONTRIBUTING.md`, lives in a separate, **private** `.github-private` repository. This split keeps the public profile in this repository minimal and out of view of contributor templates that aren't relevant to outside readers.
 
 ## Editing the public profile
 
@@ -30,8 +31,8 @@ Org-level templates that should apply across our **private** repositories — `C
 
 ## What this does not do
 
-- **No community-health defaults for the working repos.** Every FreedomHotspot
-  working repo is private, and GitHub only applies a public `.github` repo's
-  defaults to *public* repos. `.github-private` is the one that matters.
+- **No community-health defaults beyond the pull request template.** GitHub
+  applies default community health files only from this public repository,
+  to every repository in the organisation that has no file of its own.
 - **No code, no CI, no release process.** It exists to render one Markdown file
   on the org page.

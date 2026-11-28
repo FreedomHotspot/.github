@@ -26,7 +26,7 @@ Org-level templates that should apply across our **private** repositories — `C
 
 | Repo | Relationship |
 | --- | --- |
-| [`.github-private`](https://github.com/FreedomHotspot/.github-private) | The same idea for private repos — CONTRIBUTING, PR template, STANDARDS |
+| [`.github-private`](https://github.com/FreedomHotspot/.github-private) | The same idea for private repos — CONTRIBUTING, PR template |
 
 ## What this does not do
 

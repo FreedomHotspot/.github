@@ -29,7 +29,7 @@ check: markdownlint actionlint
 # Every linter, no fixes applied.
 lint: markdownlint actionlint
 
-# Lint the Markdown structure (not links; see STANDARDS.md section 6).
+# Lint the Markdown structure (not links; see handbook standards.md section 6).
 markdownlint *args:
     docker run --rm -v "{{ justfile_directory() }}:/repo:ro" -w /repo node:26 npx --yes markdownlint-cli2@{{ markdownlint_version }} {{ args }}
 

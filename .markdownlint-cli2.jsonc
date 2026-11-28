@@ -1,4 +1,4 @@
-// House Markdown rules. Structure only — see .github-private STANDARDS.md §6:
+// House Markdown rules. Structure only — see handbook standards.md §6:
 // "it checks Markdown structure, not whether links resolve".
 {
   // Directories that contain Markdown we did not write. vendor/ matters most:
